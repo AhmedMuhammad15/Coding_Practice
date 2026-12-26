@@ -1,7 +1,7 @@
 num = int(input("Enter your Number: "))
 if num == 0:
-    print("Zero")
+    print("The number you typed is Zero")
 elif num % 2 == 0:
-    print("Even")
+    print("The number you typed is Even")
 else:
-    print("odd")
+    print("The number you typed is Odd")
