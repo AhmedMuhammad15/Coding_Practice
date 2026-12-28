@@ -7,4 +7,5 @@ def count_letter(word, target):
 print(count_letter("ahmed", "m"))
 print(count_letter("pakistan", "a"))
 print(count_letter("coder", "e"))
+print(count_letter("student", "t"))
 
